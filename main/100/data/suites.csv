@@ -1,0 +1,171 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Test that user can't connect with empty password.","2044","test_db_connection_with_empty_password","tests.integration","2026-12-30","passed","2026-12-30","","test_password_rotation","",""
+"This tests checks that a cluster recovers from a full cluster restart.
+
+    The test can be called a full cluster crash when the signal sent to the OS process
+    is SIGKILL.
+    ","0","test_full_cluster_restart[SIGTERM-postgres]","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_self_healing_1","",""
+"Tries deploying an arm64 charm on amd64 host.","44793","test_arm_charm_on_amd_host","tests.integration","2026-12-30","passed","2026-12-30","","test_wrong_arch","",""
+"Test data persists through a graceful restart.","19616","test_persist_data_through_graceful_restart","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Scale the database to zero units and scale up again.","387335","test_scaling_to_zero","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_self_healing_2","",""
+"Deploy Mattermost to test the 'db' relation.
+
+    Mattermost needs TLS enabled on PostgreSQL to correctly connect to it.
+
+    Args:
+        ops_test: The ops test framework
+    ","2264","test_mattermost_db","tests.integration","2026-12-30","broken","2026-12-30","","test_tls","",""
+"Write to primary, read data from secondaries (check consistency).","15382","test_consistency","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_replication","",""
+"Test that there is no read-only endpoint in a standalone cluster.","81858","test_primary_read_only_endpoint_in_standalone_cluster","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"Remove unit with force while storage is alive.","104299","test_app_force_removal","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_smoke","",""
+"Test updating from stable channel.","293782","test_upgrade_from_stable","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_upgrade_from_stable","",""
+"Build and deploy two units of PostgreSQL in GCP and then test PITR backup and restore actions.","0","test_pitr_backup_gcp","tests.integration","2026-12-30","skipped","2026-12-30","","test_backups_pitr_gcp","",""
+"","68721","test_remove_tls","tests.integration","2026-12-30","passed","2026-12-30","","test_tls","",""
+"Build and deploy two units of PostgreSQL in AWS and then test PITR backup and restore actions.","1745604","test_pitr_backup_ceph","tests.integration","2026-12-30","passed","2026-12-30","","test_backups_pitr_ceph","",""
+"Test data is replicated to new units after a scale up.","218039","test_scale_down_and_up","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"","2045","test_settings_are_correct[2]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"","39","test_exporter_is_up[2]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Test superuser actions and the request for more permissions.","848","test_user_with_extra_roles","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"","0","test_delete_pod","tests.integration","2026-12-30","skipped","2026-12-30","","test_backups_gcp","",""
+"Deploy both charms (application and database) to use in the tests.","70655","test_deploy_charms","tests.integration.relations","2026-12-30","passed","2026-12-30","","test_relations","",""
+"Test promoting the standby cluster.","55229","test_promote_standby","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_async_replication","",""
+"Build the charm-under-test and deploy it.
+
+    Assert on the unit status before any relations/configurations take place.
+    ","144193","test_build_and_deploy","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Simple test to ensure that the PostgreSQL and application charms get deployed.","0","test_deploy_stable","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_upgrade_to_primary_label","",""
+"Build and deploy two units of PostgreSQL in GCP and then test the backup and restore actions.","0","test_backup_gcp","tests.integration","2026-12-30","skipped","2026-12-30","","test_backups_gcp","",""
+"Checks if charm gets blocked when trying to disable a plugin in use.","150774","test_plugin_objects","tests.integration","2026-12-30","passed","2026-12-30","","test_plugins","",""
+"Test that passwords don't get exposed on postgresql logs.","926","test_no_password_exposed_on_logs","tests.integration","2026-12-30","passed","2026-12-30","","test_password_rotation","",""
+"","346652","test_fail_and_rollback","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_upgrade","",""
+"Test that the relation can be broken and re-established.","120294","test_reestablish_relation","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_async_replication","",""
+"Redeploy the charm in the same model to test that it works after a forceful removal.","0","test_redeploy_charm_same_model_after_forcing_removal","tests.integration","2026-12-30","skipped","2026-12-30","","test_charm","",""
+"Test that an application can request additional databases using the same interface.","80066","test_an_application_can_request_multiple_databases","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"Test that's possible to change PostgreSQL parameters.","55259","test_postgresql_parameters_change","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Test that in general, there is no change when password validation fails.","12604","test_no_password_change_on_invalid_password","tests.integration","2026-12-30","passed","2026-12-30","","test_password_rotation","",""
+"Test basic functionality of database relation interface.","277026","test_database_relation_with_charm_libraries","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"","86426","test_interruption_db_process[SIGTERM-/usr/bin/patroni]","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_self_healing_1","",""
+"","15146","test_default_all","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_synchronous_policy","",""
+"","247558","test_freeze_db_process[/usr/bin/patroni]","tests.integration.ha_tests","2026-12-30","failed","2026-12-30","","test_self_healing_1","",""
+"","2046","test_settings_are_correct[0]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Build the charm and deploy it.","158222","test_deploy_active","tests.integration","2026-12-30","passed","2026-12-30","","test_password_rotation","",""
+"Test async replication between two PostgreSQL clusters.","183279","test_async_replication","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_async_replication","",""
+"Test that a previously broken relation would be functional if restored.","108883","test_restablish_relation","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"","37953","test_majority","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_synchronous_policy","",""
+"","310444","test_tls","tests.integration","2026-12-30","passed","2026-12-30","","test_tls","",""
+"Build and deploy two PostgreSQL cluster in two separate models to test async replication.","229695","test_deploy_async_replication_setup","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_async_replication","",""
+"","14","test_database_is_up[1]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Test restart of all the units simultaneously.","105495","test_restart","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_restart","",""
+"Trust existing blocked deployment.
+
+    Assert on the application status recovering to active.
+    ","147853","test_trust_blocked_deployment","tests.integration","2026-12-30","passed","2026-12-30","","test_trust","",""
+"","23","test_database_is_up[0]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Build and deploy three unit of PostgreSQL.","237232","test_build_and_deploy","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_self_healing_2","",""
+"Test charm deploy in dirty environment with garbage storage.","103342","test_app_garbage_ignorance","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_smoke","",""
+"Build and deploy three units of PostgreSQL.","71945","test_build_and_deploy","tests.integration","2026-12-30","passed","2026-12-30","","test_ldap","",""
+"Checking if password is same as returned by CLI.
+
+    I.e. we're manipulating the secret we think we're manipulating.
+    ","2394","test_password_from_secret_same_as_cli","tests.integration","2026-12-30","passed","2026-12-30","","test_password_rotation","",""
+"Test that an application can connect to different clusters of the same database.","108652","test_an_application_can_connect_to_multiple_aliased_database_clusters","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"Simple test to ensure that the PostgreSQL and application charms get deployed.","0","test_deploy_stable","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_rollback_to_master_label","",""
+"","91155","test_interruption_db_process[SIGKILL-/usr/bin/patroni]","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_self_healing_1","",""
+"Build and deploy two units of PostgreSQL in microceph, test backup and restore actions.","614937","test_backup_ceph","tests.integration","2026-12-30","passed","2026-12-30","","test_backups_ceph","",""
+"","43","test_exporter_is_up[1]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Test that two different application connect to the database with different credentials.","78841","test_two_applications_doesnt_share_the_same_relation_data","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"","79083","test_interruption_db_process[SIGKILL-postgres]","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_self_healing_1","",""
+"Build and deploy two units of PostgreSQL in AWS and then test the backup and restore actions.","0","test_backup_aws","tests.integration","2026-12-30","skipped","2026-12-30","","test_backups_aws","",""
+"Test data persists through a failure.","92926","test_persist_data_through_failure","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Test password rotation action.","158834","test_password_rotation","tests.integration","2026-12-30","passed","2026-12-30","","test_password_rotation","",""
+"Tries deploying an amd64 charm on arm64 host.","0","test_amd_charm_on_arm_host","tests.integration","2026-12-30","skipped","2026-12-30","","test_wrong_arch","",""
+"Completely cut and restore network.","0","test_network_cut","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_self_healing_1","",""
+"Test that there is read-only endpoint in a scaled up cluster.","182161","test_read_only_endpoint_in_scaled_up_cluster","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"Simple test to ensure that the PostgreSQL and application charms get deployed.","200612","test_deploy_stable","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_upgrade_from_stable","",""
+"Build and deploy three unit of PostgreSQL.","178253","test_build_and_deploy","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_self_healing_1","",""
+"Build and deploy two units of PostgreSQL in AWS and then test PITR backup and restore actions.","0","test_pitr_backup_aws","tests.integration","2026-12-30","skipped","2026-12-30","","test_backups_pitr_aws","",""
+"Redeploy the charm in the same model to test that it works.","115632","test_redeploy_charm_same_model","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"","14","test_labels_consistency_across_pods[0]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"","30584","test_switchover_sync_standby","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"","25","test_application_created_required_resources","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Test that a relation with no database name doesn't block the charm.","56244","test_relation_with_no_database_name","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"","0","test_block_on_missing_region","tests.integration","2026-12-30","skipped","2026-12-30","","test_backups_gcp","",""
+"Test that the charm can be deployed with a storage with more restrictive permissions.","63462","test_storage_with_more_restrictive_permissions","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Build and deploy three unit of PostgreSQL.","186196","test_build_and_deploy","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_replication","",""
+"Tests that an automatic failover is triggered after an issue happens in the leader.","19074","test_automatic_failover_after_leader_issue","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Test that the user is removed when the relation is broken.","53738","test_relation_broken","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"","12","test_labels_consistency_across_pods[2]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"","81342","test_interruption_db_process[SIGTERM-postgres]","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_self_healing_1","",""
+"","34087","test_application_removal","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Build and deploy a PostgreSQL cluster and a test application.","155651","test_deploy","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_restart","",""
+"","40745","test_constant","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_synchronous_policy","",""
+"Test that the password can't be set to an empty string.","8151","test_empty_password","tests.integration","2026-12-30","passed","2026-12-30","","test_password_rotation","",""
+"Delete headless service, verify error state, recreate, and recover.","34643","test_headless_service_error_and_recovery","tests.integration","2026-12-30","passed","2026-12-30","","test_headless_service","",""
+"Test worker process configuration parameters are applied correctly.","48848","test_worker_process_configs","tests.integration","2026-12-30","passed","2026-12-30","","test_config","",""
+"Test the audit plugin.","162519","test_audit_plugin","tests.integration","2026-12-30","passed","2026-12-30","","test_audit","",""
+"A forceful restart with deleted data and without transaction logs (forced clone).","0","test_forceful_restart_without_data_and_transaction_logs","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_self_healing_1","",""
+"","0","test_fail_and_rollback","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_rollback_to_master_label","",""
+"Test that the admin role gives access to all the databases.","141211","test_admin_role","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"","223408","test_glauth_integration","tests.integration","2026-12-30","passed","2026-12-30","","test_ldap","",""
+"This tests checks that a cluster recovers from a full cluster restart.
+
+    The test can be called a full cluster crash when the signal sent to the OS process
+    is SIGKILL.
+    ","0","test_full_cluster_restart[SIGTERM-/usr/bin/patroni]","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_self_healing_1","",""
+"Deploy the charm and wait for active/idle.","342068","test_deploy","tests.integration","2026-12-30","passed","2026-12-30","","test_headless_service","",""
+"Test application deploy in dirty environment with garbage storage from another application.","583249","test_app_resources_conflicts","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_smoke","",""
+"Test that async replication fails back correctly.","70618","test_async_replication_failover_in_secondary_cluster","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_async_replication","",""
+"","268923","test_extensions_blocking","tests.integration","2026-12-30","passed","2026-12-30","","test_db","",""
+"Build and deploy one unit of PostgreSQL and then test the available plugins.","182948","test_plugins","tests.integration","2026-12-30","passed","2026-12-30","","test_plugins","",""
+"","12","test_database_is_up[2]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Check that writes in one cluster are not replicated to another cluster.","120059","test_no_data_replicated_between_clusters","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_replication","",""
+"Deploy Finos Waltz to test the 'db' relation.
+
+    Args:
+        ops_test: The ops test framework
+        charm: `charm` fixture
+    ","401525","test_finos_waltz_db","tests.integration","2026-12-30","passed","2026-12-30","","test_db","",""
+"Simple test to ensure that the PostgreSQL and application charms get deployed.","216487","test_deploy_latest","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_upgrade","",""
+"","248593","test_invalid_extra_user_roles","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"Test that an application can connect to different clusters of the same database.","118648","test_an_application_can_connect_to_multiple_database_clusters","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_1","",""
+"Test that the charm can handle invalid and valid backup configurations.","0","test_invalid_config_and_recovery_after_fixing_it","tests.integration","2026-12-30","skipped","2026-12-30","","test_backups_gcp","",""
+"Test that async replication fails over correctly.","68596","test_async_replication_failover_in_main_cluster","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_async_replication","",""
+"","83036","test_freeze_db_process[postgres]","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_self_healing_1","",""
+"","713775","test_discourse","tests.integration.new_relations","2026-12-30","broken","2026-12-30","","test_new_relations_2","",""
+"Test wal_compression configuration parameter.","50315","test_wal_compression_config","tests.integration","2026-12-30","passed","2026-12-30","","test_config","",""
+"Tests that the cluster maintains a primary after the primary is deleted.","62398","test_cluster_is_stable_after_leader_deletion","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"","0","test_upgrade","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_upgrade_to_primary_label","",""
+"Kill primary unit, check reelection.","80237","test_reelection","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_replication","",""
+"Test that is possible to restore a backup to another PostgreSQL cluster.","0","test_restore_on_new_cluster","tests.integration","2026-12-30","skipped","2026-12-30","","test_backups_gcp","",""
+"This tests checks that a cluster recovers from a full cluster restart.
+
+    The test can be called a full cluster crash when the signal sent to the OS process
+    is SIGKILL.
+    ","0","test_full_cluster_restart[SIGKILL-/usr/bin/patroni]","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_self_healing_1","",""
+"","40","test_exporter_is_up[0]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Tests deploying and relating to the Indico charm.","212473","test_indico_datatabase","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_2","",""
+"Build and deploy the charm and saturate its pgdata volume.","791820","test_filling_and_emptying_pgdata_storage","tests.integration","2026-12-30","passed","2026-12-30","","test_storage","",""
+"Test that the pre-upgrade-check action runs successfully.","9251","test_pre_upgrade_check","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_upgrade","",""
+"","13","test_labels_consistency_across_pods[1]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"Test that check relation data.","288326","test_relations","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_relations_coherence","",""
+"Build and deploy three unit of PostgreSQL.","155945","test_build_and_deploy","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_synchronous_policy","",""
+"Build and deploy three units of PostgreSQL.","9694","test_build_and_deploy","tests.integration","2026-12-30","passed","2026-12-30","","test_tls","",""
+"Build and deploy one unit of PostgreSQL and then test config with wrong parameters.","106107","test_config_parameters","tests.integration","2026-12-30","passed","2026-12-30","","test_config","",""
+"Test that async replication works when scaling the clusters.","427863","test_scaling","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_async_replication","",""
+"This tests checks that a cluster recovers from a full cluster restart.
+
+    The test can be called a full cluster crash when the signal sent to the OS process
+    is SIGKILL.
+    ","0","test_full_cluster_restart[SIGKILL-postgres]","tests.integration.ha_tests","2026-12-30","skipped","2026-12-30","","test_self_healing_1","",""
+"","131045","test_legacy_and_modern_endpoints_simultaneously","tests.integration.relations","2026-12-30","passed","2026-12-30","","test_relations","",""
+"","79719","test_roles_blocking","tests.integration","2026-12-30","passed","2026-12-30","","test_db","",""
+"Test that the pre-upgrade-check action runs successfully.","10289","test_pre_upgrade_check","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_upgrade_from_stable","",""
+"","292005","test_upgrade_from_edge","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_upgrade","",""
+"Test switching over to the second cluster.","159997","test_switchover","tests.integration.ha_tests","2026-12-30","passed","2026-12-30","","test_async_replication","",""
+"Test basic functionality of database relation interface.","143885","test_database_deploy_clientapps","tests.integration.new_relations","2026-12-30","passed","2026-12-30","","test_new_relations_2","",""
+"","2047","test_settings_are_correct[1]","tests.integration","2026-12-30","passed","2026-12-30","","test_charm","",""
+"","211815","test_pg_hba","tests.integration","2026-12-30","passed","2026-12-30","","test_pg_hba","",""
+"Build and deploy the charm with trust set to false.
+
+    Assert on the unit status being blocked due to lack of trust.
+    ","33501","test_deploy_without_trust","tests.integration","2026-12-30","passed","2026-12-30","","test_trust","",""
