@@ -1,0 +1,445 @@
+[32mINFO    [0m juju.model:__init__.py:2301 Deploying ch:amd64/focal/indico-335
+[32mINFO    [0m juju.model:__init__.py:2301 Deploying ch:amd64/jammy/redis-k8s-42
+[32mINFO    [0m juju.model:__init__.py:2301 Deploying ch:amd64/jammy/redis-k8s-42
+[33mWARNING [0m juju.model:__init__.py:1683 relate is deprecated and will be removed. Use integrate instead.
+[33mWARNING [0m juju.model:__init__.py:1683 relate is deprecated and will be removed. Use integrate instead.
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [allocating] waiting: installing agent
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for redis-broker availability
+[32mINFO    [0m integration.new_relations.test_new_relations_2:test_new_relations_2.py:163 Verifying that the charm doesn't block when the extensions are enabled
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  database/0 [idle] active: Primary
+  database/1 [idle] active: 
+  database/2 [idle] active: 
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  database/0 [idle] active: Primary
+  database/1 [idle] active: 
+  database/2 [idle] active: 
+[33mWARNING [0m juju.model:__init__.py:1683 relate is deprecated and will be removed. Use integrate instead.
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  database/0 [idle] active: Primary
+  database/1 [idle] active: 
+  database/2 [idle] active: 
+  indico/0 [idle] waiting: Waiting for database availability
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  database/0 [idle] active: Primary
+  database/1 [idle] active: 
+  database/2 [idle] active: 
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] waiting: Waiting for pebble
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  indico/0 [idle] active:
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller          Cloud/Region        Version  SLA          Timestamp
+testing  concierge-microk8s  microk8s/localhost  3.6.31   unsupported  05:26:34Z
+
+App            Version  Status   Scale  Charm           Channel        Rev  Address         Exposed  Message
+database       14.24    active       3  postgresql-k8s                   0  10.152.183.227  no       
+discourse-k8s           waiting      1  discourse-k8s   latest/stable  326  10.152.183.74   no       Waiting for database relation
+indico         3.3.12   active       1  indico          latest/edge    335  10.152.183.43   no       
+redis-broker   7.2.5    active       1  redis-k8s       latest/edge     42  10.152.183.254  no       
+redis-cache    7.2.5    active       1  redis-k8s       latest/edge     42  10.152.183.217  no       
+redis-k8s      7.2.5    active       1  redis-k8s       latest/edge     42  10.152.183.124  no       
+
+Unit              Workload  Agent  Address      Ports  Message
+database/0*       active    idle   10.1.222.75         Primary
+database/1        active    idle   10.1.222.77         
+database/2        active    idle   10.1.222.76         
+discourse-k8s/0*  waiting   idle   10.1.222.78         Waiting for database relation
+indico/0*         active    idle   10.1.222.81         
+redis-broker/0*   active    idle   10.1.222.85         
+redis-cache/0*    active    idle   10.1.222.83         
+redis-k8s/0*      active    idle   10.1.222.80         
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+unit-database-2: 04:42:51 ERROR unit.database/2.juju-log upgrade:2: Failed to list PostgreSQL database users: connection to server at "database-2.database-endpoints.testing.svc.cluster.local" (10.1.222.76), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+unit-redis-k8s-0: 04:43:59 ERROR unit.redis-k8s/0.juju-log redis-peers:3: Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:43:59 ERROR unit.redis-k8s/0.juju-log redis-peers:3: Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:43:59 ERROR unit.redis-k8s/0.juju-log redis-peers:3: Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:44:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:00 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:44:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:44:07 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:07 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:44:07 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:44:07 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:17 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:17 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:44:17 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:44:17 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:29 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:29 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:44:29 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:44:29 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:40 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:40 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:44:40 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:44:40 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:48 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:44:48 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:44:48 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:44:48 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:00 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:45:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:45:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:08 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:08 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:45:08 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:45:08 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:17 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:17 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:45:17 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:45:17 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:28 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:28 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:45:28 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:45:28 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:36 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:36 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:45:36 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:45:36 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:45 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:45 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:45:45 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:45:45 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:55 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:45:55 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:45:55 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:45:55 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:05 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:05 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:46:05 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:46:05 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:15 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:15 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:46:15 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:46:15 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:24 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:24 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:46:24 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:46:24 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:36 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:36 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:46:36 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:46:36 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:47 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:47 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:46:47 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:46:47 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:56 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:46:56 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:46:56 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:46:56 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:07 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:07 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:47:07 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:47:07 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:19 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:19 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:47:19 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:47:19 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:30 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:30 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:47:30 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:47:30 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:40 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:40 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:47:40 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:47:40 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:49 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:49 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:47:49 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:47:49 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:57 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:47:57 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:47:57 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:47:58 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:07 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:07 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:48:07 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:48:07 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:16 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:16 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:48:16 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:48:16 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:27 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:27 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:48:27 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:48:27 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:36 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:36 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:48:36 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:48:36 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:46 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:46 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:48:46 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:48:46 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:56 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:48:56 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:48:56 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:48:56 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:04 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:04 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:49:04 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:49:04 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:14 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:14 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:49:14 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:49:14 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:22 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:22 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:49:22 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:49:22 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:33 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:33 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:49:33 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:49:33 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:41 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:41 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:49:41 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:49:41 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:52 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:49:52 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:49:52 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:49:52 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:03 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:03 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:50:03 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:50:03 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:14 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:14 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:50:14 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:50:14 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:22 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:22 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:50:22 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:50:23 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:31 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:31 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:50:31 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:50:31 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:40 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:40 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:50:40 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:50:40 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:51 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:50:51 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:50:51 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:50:51 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:00 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:51:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:51:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:11 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:11 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:51:11 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:51:11 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:20 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:20 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:51:20 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:51:20 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:29 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:29 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:51:29 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:51:29 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:39 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:39 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:51:39 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:51:39 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:49 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:51:49 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:51:49 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:51:49 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:00 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:52:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:52:00 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:09 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:09 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:52:09 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:52:09 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:20 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:20 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:52:20 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:52:21 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:32 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:32 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:52:32 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:52:32 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:41 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:41 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:52:41 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:52:41 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:52 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:52:52 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:52:52 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:52:52 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:01 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:01 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:53:01 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:53:01 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:12 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:12 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:53:12 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:53:12 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:22 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:22 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:53:22 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:53:22 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:32 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:32 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:53:32 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:53:32 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:58 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:53:58 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:53:58 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:53:58 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-cache-0: 04:54:15 ERROR unit.redis-cache/0.juju-log redis-peers:7: Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-cache-0: 04:54:15 ERROR unit.redis-cache/0.juju-log redis-peers:7: Unit redis-cache/0 doesn't agree on tracked master
+unit-redis-cache-0: 04:54:15 ERROR unit.redis-cache/0.juju-log redis-peers:7: Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-broker-0: 04:54:22 ERROR unit.redis-broker/0.juju-log redis-peers:6: Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-broker-0: 04:54:22 ERROR unit.redis-broker/0.juju-log redis-peers:6: Unit redis-broker/0 doesn't agree on tracked master
+unit-redis-broker-0: 04:54:22 ERROR unit.redis-broker/0.juju-log redis-peers:6: Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:54:30 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:54:30 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:54:30 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:54:30 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-cache-0: 04:54:42 ERROR unit.redis-cache/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-cache-0: 04:54:42 ERROR unit.redis-cache/0.juju-log Unit redis-cache/0 doesn't agree on tracked master
+unit-redis-cache-0: 04:54:42 ERROR unit.redis-cache/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-cache-0: 04:54:42 ERROR unit.redis-cache/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-broker-0: 04:54:51 ERROR unit.redis-broker/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-broker-0: 04:54:51 ERROR unit.redis-broker/0.juju-log Unit redis-broker/0 doesn't agree on tracked master
+unit-redis-broker-0: 04:54:51 ERROR unit.redis-broker/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-broker-0: 04:54:51 ERROR unit.redis-broker/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:54:57 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+unit-redis-k8s-0: 04:54:57 ERROR unit.redis-k8s/0.juju-log Unit redis-k8s/0 doesn't agree on tracked master
+unit-redis-k8s-0: 04:54:57 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to localhost:26379. Connection refused.
+unit-redis-k8s-0: 04:54:57 ERROR unit.redis-k8s/0.juju-log Error when connecting to sentinel: Error 111 connecting to 0.0.0.0:26379. Connection refused.
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
